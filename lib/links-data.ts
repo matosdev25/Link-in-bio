@@ -15,7 +15,6 @@ export const projectLogos = {
   vibex: "/assets/logos/projects/vibex/vibex-logo.png",
   grafik2: "/assets/logos/projects/grafik2/grafik2-logo.png",
   eureka: "/assets/logos/projects/eureka/eureka-logo.png",
-  asumlex: "/assets/logos/projects/asumlex/asumlex-logo.png",
 };
 
 export const heroStats = {
@@ -62,11 +61,11 @@ export const projects = [
     accentColor: "#22C55E",
   },
   {
-    name: "ASUMLEX",
-    description: "Web institucional legal.",
-    href: "https://asumlex.vercel.app",
-    logo: projectLogos.asumlex,
-    accentColor: "#C9A24A",
+    name: "CTRLB",
+    description: "",
+    href: "https://ctrlb.net/",
+    logo: "",
+    accentColor: "#22C55E",
   },
   {
     name: "Monexity",
