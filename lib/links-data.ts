@@ -15,6 +15,7 @@ export const projectLogos = {
   vibex: "/assets/logos/projects/vibex/vibex-logo.png",
   grafik2: "/assets/logos/projects/grafik2/grafik2-logo.png",
   eureka: "/assets/logos/projects/eureka/eureka-logo.png",
+  ctrlb: "/assets/logos/projects/ctrlb/ctrlb-logo.png",
 };
 
 export const heroStats = {
@@ -64,7 +65,7 @@ export const projects = [
     name: "CTRLB",
     description: "",
     href: "https://ctrlb.net/",
-    logo: "",
+    logo: projectLogos.ctrlb,
     accentColor: "#22C55E",
   },
   {
